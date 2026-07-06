@@ -1,0 +1,99 @@
+<div class="page">
+  <header class="navbar">
+    <div class="brand">
+      <h1>Dream Land School</h1>
+      <p>Learning for life</p>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#students">Students</a>
+      <a href="#teachers">Teachers</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero-slider">
+    <div class="slide active">
+      <div>
+        <p class="eyebrow">Welcome to Dream Land</p>
+        <h2>Quality education from Nursery to Masters</h2>
+        <p>We shape bright minds in a safe, inspiring, and future-ready environment.</p>
+        <button>Apply Now</button>
+      </div>
+    </div>
+    <div class="slide second">
+      <div>
+        <p class="eyebrow">Modern Learning</p>
+        <h2>Science, Management and Humanities for every dream</h2>
+        <p>Choose a pathway that fits your future goals and passion.</p>
+      </div>
+    </div>
+    <div class="slide third">
+      <div>
+        <p class="eyebrow">Trusted by Families</p>
+        <h2>Supportive teachers and practical learning</h2>
+        <p>Focused on academic growth, leadership, and values.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="students" class="stats-section">
+    <div class="stats-card" *ngFor="let item of stats">
+      <h3>{{ item.value }}</h3>
+      <p>{{ item.label }}</p>
+    </div>
+  </section>
+
+  <section class="info-grid">
+    <div class="panel">
+      <h3>Student Details</h3>
+      <p>Our students enjoy smart classrooms, lab learning, sports, and leadership programs.</p>
+      <ul>
+        <li>Daily academic support</li>
+        <li>Career guidance and counseling</li>
+        <li>Safe transport and campus facilities</li>
+      </ul>
+    </div>
+    <div class="panel highlight">
+      <h3>Nursery to 10</h3>
+      <p>A solid foundation for young learners with creative activities, language development, and value education.</p>
+    </div>
+  </section>
+
+  <section id="teachers" class="section">
+    <div class="section-title">
+      <h3>Our Teachers</h3>
+      <p>Experienced mentors guiding students at every stage.</p>
+    </div>
+    <div class="cards">
+      <div class="card" *ngFor="let teacher of teachers">
+        <h4>{{ teacher.name }}</h4>
+        <p>{{ teacher.subject }}</p>
+        <span>{{ teacher.role }}</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" class="section">
+    <div class="section-title">
+      <h3>Popular Courses</h3>
+      <p>Programs designed for 10+2, Bachelor, and Masters students.</p>
+    </div>
+    <div class="cards course-cards">
+      <div class="card course-card" *ngFor="let course of courses">
+        <h4>{{ course.name }}</h4>
+        <p>{{ course.description }}</p>
+        <ul>
+          <li *ngFor="let item of course.levels">{{ item }}</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section footer-banner">
+    <h3>Ready to join Dream Land School?</h3>
+    <p>Admissions are open for Nursery to Masters programs.</p>
+    <button>Contact Admissions</button>
+  </section>
+</div>

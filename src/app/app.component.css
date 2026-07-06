@@ -1,0 +1,199 @@
+:host {
+  display: block;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f9fc;
+  color: #1f2937;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #0f172a;
+  color: white;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.brand p {
+  margin: 0.2rem 0 0;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+nav a {
+  margin-left: 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero-slider {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 1.2rem;
+}
+
+.slide {
+  min-height: 280px;
+  padding: 1.5rem;
+  border-radius: 20px;
+  color: white;
+  display: flex;
+  align-items: end;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.slide.second {
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+}
+
+.slide.third {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+}
+
+.slide h2 {
+  margin: 0.3rem 0;
+  font-size: 1.5rem;
+}
+
+.slide p {
+  margin: 0.3rem 0 0;
+  line-height: 1.5;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+button {
+  margin-top: 0.9rem;
+  border: none;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: #fff;
+  color: #111827;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 0 1.2rem 1rem;
+}
+
+.stats-card,
+.panel,
+.card,
+.footer-banner {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.stats-card {
+  padding: 1rem;
+  text-align: center;
+}
+
+.stats-card h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #2563eb;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+  padding: 0 1.2rem 1rem;
+}
+
+.panel {
+  padding: 1.2rem;
+}
+
+.panel.highlight {
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+}
+
+.section {
+  padding: 1rem 1.2rem 1.2rem;
+}
+
+.section-title {
+  margin-bottom: 1rem;
+}
+
+.section-title h3 {
+  margin-bottom: 0.2rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+}
+
+.card h4 {
+  margin-top: 0;
+}
+
+.card span {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.course-cards {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.course-card ul {
+  padding-left: 1rem;
+  color: #334155;
+}
+
+.footer-banner {
+  margin: 0 1.2rem 1.2rem;
+  padding: 1.2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .hero-slider,
+  .stats-section,
+  .cards,
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    margin-top: 0.7rem;
+  }
+}
